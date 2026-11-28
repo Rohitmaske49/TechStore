@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore | Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Tech<span>Store.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="products.html" class="cart">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <section class="page-heading">
+        <h1>Our Products</h1>
+        <p>Explore the latest technology at affordable prices.</p>
+    </section>
+
+    <section class="search-section">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search laptops, mobiles, headphones..."
+            oninput="searchProducts()">
+    </section>
+
+    <section class="section">
+        <div class="product-grid" id="product-list">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500" alt="Laptop">
+                <h3>Premium Laptop</h3>
+                <p>Powerful laptop for work and study.</p>
+                <h4>₹55,999</h4>
+                <button onclick="addToCart('Premium Laptop')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500" alt="Smartphone">
+                <h3>Smartphone</h3>
+                <p>Modern smartphone with amazing features.</p>
+                <h4>₹24,999</h4>
+                <button onclick="addToCart('Smartphone')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Headphones">
+                <h3>Wireless Headphones</h3>
+                <p>Enjoy clear sound and deep bass.</p>
+                <h4>₹2,499</h4>
+                <button onclick="addToCart('Wireless Headphones')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Smartwatch">
+                <h3>Smart Watch</h3>
+                <p>Track your activities and stay connected.</p>
+                <h4>₹3,999</h4>
+                <button onclick="addToCart('Smart Watch')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=500" alt="Mouse">
+                <h3>Wireless Mouse</h3>
+                <p>Comfortable and smooth performance.</p>
+                <h4>₹799</h4>
+                <button onclick="addToCart('Wireless Mouse')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500" alt="Keyboard">
+                <h3>Gaming Keyboard</h3>
+                <p>Mechanical keyboard for gaming and work.</p>
+                <h4>₹1,999</h4>
+                <button onclick="addToCart('Gaming Keyboard')">Add to Cart</button>
+            </div>
+
+        </div>
+
+        <p id="no-results" class="center" hidden>No products found.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 TechStore. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
